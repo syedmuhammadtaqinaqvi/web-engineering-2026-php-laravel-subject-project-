@@ -83,9 +83,6 @@
         a:hover {
             color: var(--primary-dark);
         }
-    </style>
-            color: #fff;
-        }
         .content-wrapper {
             min-height: calc(100vh - 80px);
         }
